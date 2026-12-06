@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Person Form</title>
+</head>
+<body>
+    <h2>Enter a person</h2>
+
+    <form action="Controller" method="post">
+        <p>
+            <label>First name:
+                <input type="text" name="prenom" required>
+            </label>
+        </p>
+        <p>
+            <label>Last name:
+                <input type="text" name="nom" required>
+            </label>
+        </p>
+        <p>
+            <label>Birth date (yyyy-mm-dd):
+                <input type="text" name="date_naiss"
+                       placeholder="yyyy-mm-dd" required>
+            </label>
+        </p>
+        <p>
+            Sex:
+            <label><input type="radio" name="sex" value="M" required> Male</label>
+            <label><input type="radio" name="sex" value="F"> Female</label>
+        </p>
+        <p><input type="submit" value="Send"></p>
+    </form>
+</body>
+</html>
